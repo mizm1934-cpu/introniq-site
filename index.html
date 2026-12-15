@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
     <meta name="description" content="Introniq places your guides and articles as recommended reading inside premium news and lifestyle publications, for banking, investing, insurance, lending and mortgages, small business finance and travel brands, built to drive quotes, downloads, account openings and other actions that matter." />
-    <link rel="icon" href="data:," />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <title>Introniq — Content distribution for brands with something worth reading</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -81,6 +83,8 @@
       }
       .wordmark { font-size: 1.65rem; font-weight: 700; letter-spacing: 0.01em; }
       .wordmark span { color: var(--green); }
+      .wordmark { display: inline-flex; align-items: center; gap: 0.55rem; }
+      .wordmark img { height: 2.1rem; width: 2.1rem; }
       .masthead nav { display: flex; gap: 4px; flex-wrap: wrap; }
       .masthead nav a {
         color: var(--ink); text-decoration: none; font-weight: 600;
@@ -365,7 +369,7 @@
   <body>
     <header class="masthead">
       <div class="wrap">
-        <div class="wordmark">Intro<span>niq</span></div>
+        <div class="wordmark"><img src="/logo-icon.png" alt="" />Intro<span>niq</span></div>
         <nav aria-label="Site">
           <a href="#placement">The placement</a>
           <a href="#how">How it works</a>
