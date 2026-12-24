@@ -645,8 +645,9 @@
             <button type="button" class="chip" data-filter="realestate" aria-pressed="false">Real Estate</button>
             <button type="button" class="chip" data-filter="education" aria-pressed="false">Education &amp; Training</button>
             <button type="button" class="chip" data-filter="healthcare" aria-pressed="false">Private Healthcare</button>
+            <button type="button" class="chip" data-filter="wellness" aria-pressed="false">Wellness</button>
           </div>
-          <p class="filter-status" id="filter-status" aria-live="polite">Showing all eleven industries.</p>
+          <p class="filter-status" id="filter-status" aria-live="polite">Showing all twelve industries.</p>
 
           <div class="ind-grid" id="ind-grid">
             <article class="ind-card" data-sector="banking">
@@ -797,6 +798,18 @@
                 <li>Patient questions answered honestly</li>
               </ul>
             </article>
+            <article class="ind-card" data-sector="wellness">
+              <h3>Wellness</h3>
+              <p>
+                Memberships are won on routine and identity, not on a single workout. Clubs, studios, and recovery brands grow when their content reaches people already investing in how they feel.
+              </p>
+              <p class="travels">Content that performs</p>
+              <ul>
+                <li>Membership and founding rate campaigns</li>
+                <li>Programming and recovery content, promoted properly</li>
+                <li>Events, open houses, and waitlist building</li>
+              </ul>
+            </article>
           </div>
 
           <p class="fit-line">
@@ -907,7 +920,7 @@
         var cards = Array.prototype.slice.call(document.querySelectorAll('.ind-card'));
         var status = document.getElementById('filter-status');
         var names = {
-          all: 'all eleven industries',
+          all: 'all twelve industries',
           banking: 'Banking',
           investing: 'Investing',
           insurance: 'Insurance',
@@ -918,7 +931,8 @@
           legal: 'Legal Services',
           realestate: 'Real Estate',
           education: 'Education & Training',
-          healthcare: 'Private Healthcare'
+          healthcare: 'Private Healthcare',
+          wellness: 'Wellness'
         };
         chips.forEach(function (chip) {
           chip.addEventListener('click', function () {
@@ -933,7 +947,7 @@
               card.hidden = !show;
             });
             status.textContent = filter === 'all'
-              ? 'Showing all eleven industries.'
+              ? 'Showing all twelve industries.'
               : 'Showing ' + names[filter] + '.';
           });
         });
