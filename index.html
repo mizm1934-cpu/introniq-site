@@ -640,8 +640,13 @@
             <button type="button" class="chip" data-filter="lending" aria-pressed="false">Lending &amp; Mortgages</button>
             <button type="button" class="chip" data-filter="smb" aria-pressed="false">SMB Finance</button>
             <button type="button" class="chip" data-filter="travel" aria-pressed="false">Travel</button>
+            <button type="button" class="chip" data-filter="tech" aria-pressed="false">B2B Technology</button>
+            <button type="button" class="chip" data-filter="legal" aria-pressed="false">Legal Services</button>
+            <button type="button" class="chip" data-filter="realestate" aria-pressed="false">Real Estate</button>
+            <button type="button" class="chip" data-filter="education" aria-pressed="false">Education &amp; Training</button>
+            <button type="button" class="chip" data-filter="healthcare" aria-pressed="false">Private Healthcare</button>
           </div>
-          <p class="filter-status" id="filter-status" aria-live="polite">Showing all six industries.</p>
+          <p class="filter-status" id="filter-status" aria-live="polite">Showing all eleven industries.</p>
 
           <div class="ind-grid" id="ind-grid">
             <article class="ind-card" data-sector="banking">
@@ -730,6 +735,66 @@
                 <li>Destination guides and expedition storytelling</li>
                 <li>High value trips bought by affluent readers</li>
                 <li>Long planning cycles where early reading shapes the shortlist</li>
+              </ul>
+            </article>
+            <article class="ind-card" data-sector="tech">
+              <h3>B2B Technology</h3>
+              <p>
+                Business software is bought by committee and researched for months. The vendor whose research answered the hard questions early is still on the list when the budget opens.
+              </p>
+              <p class="travels">Content that performs</p>
+              <ul>
+                <li>Research reports and benchmark studies</li>
+                <li>Product comparisons and buying guides</li>
+                <li>Thought leadership that buyers actually finish</li>
+              </ul>
+            </article>
+            <article class="ind-card" data-sector="legal">
+              <h3>Legal Services</h3>
+              <p>
+                Nobody shops for a lawyer for fun. People search at a turning point, a separation, an injury, a dispute at work, and they read until they find the firm that sounds like it has handled their problem before.
+              </p>
+              <p class="travels">Content that performs</p>
+              <ul>
+                <li>Plain language guides to common legal problems</li>
+                <li>Life event and workplace explainers</li>
+                <li>Client questions answered the way clients ask them</li>
+              </ul>
+            </article>
+            <article class="ind-card" data-sector="realestate">
+              <h3>Real Estate &amp; Development</h3>
+              <p>
+                A home is the biggest decision most readers ever make, and they research it for months. The brokerage or builder whose market thinking they read along the way is the one they call when it is time.
+              </p>
+              <p class="travels">Content that performs</p>
+              <ul>
+                <li>Market reports and neighbourhood guides</li>
+                <li>New project and launch storytelling</li>
+                <li>Buying and selling walkthroughs</li>
+              </ul>
+            </article>
+            <article class="ind-card" data-sector="education">
+              <h3>Education &amp; Training</h3>
+              <p>
+                Students and professionals choose programs the way they choose careers, slowly and on evidence. Institutions that publish useful thinking recruit people who arrive already convinced.
+              </p>
+              <p class="travels">Content that performs</p>
+              <ul>
+                <li>Program and career pathway guides</li>
+                <li>Research and faculty thinking, promoted properly</li>
+                <li>Recruitment campaigns for students and staff</li>
+              </ul>
+            </article>
+            <article class="ind-card" data-sector="healthcare">
+              <h3>Private Healthcare</h3>
+              <p>
+                Private treatment is a considered purchase. Patients research clinics, compare approaches, and read outcomes carefully before they ever book a consultation.
+              </p>
+              <p class="travels">Content that performs</p>
+              <ul>
+                <li>Treatment and procedure explainers</li>
+                <li>Clinic and specialist profiles with substance</li>
+                <li>Patient questions answered honestly</li>
               </ul>
             </article>
           </div>
@@ -842,13 +907,18 @@
         var cards = Array.prototype.slice.call(document.querySelectorAll('.ind-card'));
         var status = document.getElementById('filter-status');
         var names = {
-          all: 'all six industries',
+          all: 'all eleven industries',
           banking: 'Banking',
           investing: 'Investing',
           insurance: 'Insurance',
           lending: 'Lending & Mortgages',
           smb: 'SMB Finance',
-          travel: 'Travel'
+          travel: 'Travel',
+          tech: 'B2B Technology',
+          legal: 'Legal Services',
+          realestate: 'Real Estate',
+          education: 'Education & Training',
+          healthcare: 'Private Healthcare'
         };
         chips.forEach(function (chip) {
           chip.addEventListener('click', function () {
@@ -863,7 +933,7 @@
               card.hidden = !show;
             });
             status.textContent = filter === 'all'
-              ? 'Showing all six industries.'
+              ? 'Showing all eleven industries.'
               : 'Showing ' + names[filter] + '.';
           });
         });
